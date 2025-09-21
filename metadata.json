@@ -1,0 +1,7 @@
+{
+  "name": "Live Landing Page Editor",
+  "description": "A powerful, in-browser editor to create, customize, and export single-product landing pages in real-time. Save your work locally, download the code, or generate a shareable link instantly.",
+  "display": "standalone",
+  "start_url": ".",
+  "requestFramePermissions": []
+}
